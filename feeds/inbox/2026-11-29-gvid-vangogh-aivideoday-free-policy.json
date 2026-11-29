@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T00:49:57Z",
+  "entries": [
+    {
+      "key": "20261129-gvid-guest-ten-daily-free-model-conditional",
+      "kind": "new",
+      "summary": "Gvid 공개 생성기 기본 Free Model과 FAQ의 비회원 하루 최대 10편·카드 불필요·무워터마크 MP4 안내 확인. 무료 모델의 실제 이름·길이·해상도 및 유료 모델 접근 범위 미공개로 조건부 신규 등록.",
+      "observedAt": "2026-11-29",
+      "evidence": [
+        "https://gvid.app/",
+        "https://gvid.app/pricing",
+        "https://gvid.app/terms-of-service"
+      ],
+      "site": {
+        "name": "Gvid — 비회원 일일 최대 10편 무료 후보",
+        "url": "https://gvid.app/",
+        "grade": "U",
+        "models": "기본 선택 Free Model(실제 모델명·무료 해상도·길이 미공개); T2V 및 Frame to Video UI. Seedance, Veo, Kling, Wan, H3, Grok, HappyHorse 등은 사이트 전체 카탈로그.",
+        "grant": "공식 FAQ상 1인 하루 최대 10편, 가입·결제카드 불필요, 무워터마크 MP4 안내. 실제 무료 요청 가능량 미검증.",
+        "cycle": "일일, 정확한 재충전 시각 미공개.",
+        "notes": "홈페이지의 최대 30초·4K 및 고급 모델 목록은 무료 전용 사양으로 확정하지 않음. 가격표는 유료 크레딧 팩에 무워터마크와 상업 이용권을 기재하며 홈페이지 FAQ는 일반 다운로드 및 상업 이용도 허용한다고 설명; 무료 적용 범위 실물 미검증. 공식 약관은 상업 이용 일반 허용 및 이용 제한 준수 명시. 독립 멀티모델 서비스. 2026-11-29 운영사 공식 공개 페이지 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 출시일 또는 정책 시행일과 다를 수 있음.",
+        "priority": 20,
+        "sources": [
+          "https://gvid.app/",
+          "https://gvid.app/pricing",
+          "https://gvid.app/terms-of-service"
+        ],
+        "checked": "2026-11-29",
+        "current": true
+      }
+    },
+    {
+      "key": "20261129-vangogh-seedance1pro-checkin-14credits-480p5s",
+      "kind": "new",
+      "summary": "Van Gogh Studio 신규 출석형 무료 경로. 가입 0크레딧, 대부분 지역 출석 2~7크레딧/일, 무료 계정 Seedance V1 Pro 480p·5초(가격표 14크레딧), 이미지와 영상 합산 하루 1회. 무워터마크·상업 이용 유료.",
+      "observedAt": "2026-11-29",
+      "evidence": [
+        "https://freevideogenerator.io/",
+        "https://freevideogenerator.io/pricing"
+      ],
+      "site": {
+        "name": "Van Gogh Studio — Seedance V1 Pro 출석 적립",
+        "url": "https://freevideogenerator.io/",
+        "grade": "B",
+        "models": "무료 계정 Seedance V1 Pro 480p·최대 5초, Z Image(이미지). 가격표 기준 영상 14크레딧/회.",
+        "grant": "가입 0크레딧. 대부분 지역 출석 약 2~7크레딧/일, 일일 추첨 보상 별도. 14크레딧 단가와 출석분 누적 가능 가정 시 2~7회 출석 상당; 실제 적립액/만료 미확인. 무료 시작은 계정 필요.",
+        "cycle": "UTC 하루 영상·이미지 합산 최대 1회, 출석 일일; 적립 잔액 만료 조건 미공개.",
+        "notes": "현행 홈페이지 구체적 무료 FAQ를 오래된 가입 크레딧 홍보보다 우선. 0크레딧 Van Gogh Free/Quality/Ultra 모델은 Pro/Ultra 전용. 무워터마크 및 상업 이용권은 유료 플랜. 무료 계정 카드 입력 필요 여부는 현행 직접 열람 페이지에서 명확하지 않음. 2026-11-29 운영사 공식 공개 페이지 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 출시일 또는 정책 시행일과 다를 수 있음.",
+        "priority": 30,
+        "sources": [
+          "https://freevideogenerator.io/",
+          "https://freevideogenerator.io/pricing"
+        ],
+        "checked": "2026-11-29",
+        "current": true
+      }
+    },
+    {
+      "key": "20261129-aivideoday-five-weekly-2d-3d-720p-mark",
+      "kind": "new",
+      "summary": "AIVideo.day(구 AIVideoGenerator.cc) 주 5크레딧 무료. 2D 내레이션/편집 영상 최대 1분 2편 또는 3D 애니메이션 1분 1편 상당. 720p 로컬 MP4, 워터마크 및 3초 엔드카드. 생성형 개별 실사 클립과 구분.",
+      "observedAt": "2026-11-29",
+      "evidence": [
+        "https://aivideo.day/"
+      ],
+      "site": {
+        "name": "AIVideo.day — 주간 무료 2D·3D 완성 영상",
+        "url": "https://aivideo.day/",
+        "grade": "B",
+        "models": "2D 스톡·AI 이미지·애니메이션 조립, 3D 캐릭터·세트·모션 기반 영화(베타). 음성·자막·음악 포함. 개별 T2V/I2V 생성형 영상 장면은 유료.",
+        "grant": "Google 로그인 주 5크레딧, 카드 불필요. 2D 1분 2크레딧, 3D 1분 5크레딧. 무료 클립 최대 1분, 5분당 신규 1건 제한.",
+        "cycle": "매주 5크레딧, 정확한 갱신 시점 및 무료 이월 여부 미공개.",
+        "notes": "720p MP4 브라우저 로컬 렌더 무료, 워터마크 및 3초 엔드카드 포함. 1080p 무워터마크는 유료. 호환 Chrome/Edge 또는 iOS 26 이상 Safari 등 WebCodecs 필요; 비호환 브라우저는 재생 링크 제공. 일반 생성형 비디오 모델과 분리해 분류. AI 에이전트 수정은 별도 크레딧 소비. 2026-11-29 운영사 공식 공개 페이지 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 출시일 또는 정책 시행일과 다를 수 있음.",
+        "priority": 45,
+        "sources": [
+          "https://aivideo.day/"
+        ],
+        "checked": "2026-11-29",
+        "current": true
+      }
+    }
+  ]
+}
