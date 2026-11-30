@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T00:51:31.935Z",
+  "generatedAt": "2026-11-30T00:21:35.715Z",
   "entries": [
     {
       "key": "20261020-kavel-free",
@@ -4921,6 +4921,116 @@
           "https://aivideo.day/"
         ],
         "checked": "2026-11-29",
+        "current": true
+      }
+    },
+    {
+      "key": "20261130-moveframe-daily-watermark-first-clean-nov28",
+      "kind": "changed",
+      "summary": "MoveFrame 11월 28일 갱신 홈페이지와 가격표가 최초 무료 480p·5초만 무워터마크, 이후 지역·공용 풀 조건부 일일 무료 영상은 워터마크 포함이라고 일치해 안내. 기존 11월 5일 일일 무료 원본 무워터마크 기록을 정정.",
+      "observedAt": "2026-11-30",
+      "evidence": [
+        "https://moveframe.app/",
+        "https://moveframe.app/pricing/",
+        "https://moveframe.app/image-to-video/"
+      ],
+      "site": {
+        "name": "MoveFrame — 최초 무료만 무워터마크, 일일 무료는 워터마크",
+        "url": "https://moveframe.app/",
+        "grade": "B",
+        "models": "Standard 480p·5초 T2V/I2V, 엔진명 미공개. HD 720p 및 10초 신규 생성은 유료. 별도 무료 업스케일 최대 720p.",
+        "grant": "무가입·무카드 첫 영상 1편 무워터마크. 이후 많은 지역에서 일일 무료 5크레딧/5초 1편, 공용 풀 소진 전까지, 워터마크 포함. 별도 무료 업스케일 하루 1편.",
+        "cycle": "최초 1회 및 지역·수요 조건부 일일 5크레딧, 이월 없음. 기존 연속 방문 보너스 안내 유지.",
+        "notes": "기존 20261105-moveframe-daily-clean-streak-bonus-watermarked 및 20261112-moveframe-daily-free-region-capacity-conditional 대조. 홈페이지·가격표·I2V 페이지의 현행 반복 무료 워터마크 안내가 일치. 크레딧 생성 무워터마크 일반 문구를 일일 무료 크레딧에 확대 적용하지 않음. 2026-11-30 운영사 공개 홈페이지·공식 정책 문서 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 5,
+        "sources": [
+          "https://moveframe.app/",
+          "https://moveframe.app/pricing/",
+          "https://moveframe.app/image-to-video/"
+        ],
+        "checked": "2026-11-30",
+        "current": true
+      }
+    },
+    {
+      "key": "20261130-loremotion-h3-free-480p15s-720p5s-queue",
+      "kind": "changed",
+      "summary": "LoreMotion 기존 H3 무료 480p 최대 5초 중심 기록에 공식 생성 안내의 480p 최대 15초 또는 720p 최대 5초 및 대기열 조건을 추가. 광고 기반 무료 반복·무워터마크 유지.",
+      "observedAt": "2026-11-30",
+      "evidence": [
+        "https://loremotion.com/",
+        "https://loremotion.com/generate/",
+        "https://loremotion.com/pricing/"
+      ],
+      "site": {
+        "name": "LoreMotion — H3 무료 최대 15초·720p 조건 보완",
+        "url": "https://loremotion.com/",
+        "grade": "B",
+        "models": "MiniMax H3 T2V/I2V 480p 최대 15초 또는 720p 최대 5초, 오디오 포함; LTX-Video 2.5 720p 무료 유지.",
+        "grant": "비회원 최초 1편, 무료 계정 광고 기반 반복 무료, 무카드·무워터마크 MP4 안내. H3 해상도·길이는 대기열 상황에 따라 제한 가능.",
+        "cycle": "일일 정량 상한 없음이라는 운영사 안내, 공유 GPU 대기열 및 광고.",
+        "notes": "기존 20261027-loremotion-free-ltx25-h3-unlimited 기록은 H3 480p 5초 중심, 일부 10초/720p5초 조건부. 현행 홈과 생성 안내는 480p 15초 및 720p5초 명시. 대기 15건 초과 시 720p·480p 10초 초과 작업은 한 번에 하나, 이하일 때 두 개 처리라고 설명. 혼잡 시 480p5초로 제한될 수 있다는 공식 홈페이지 FAQ 색인도 있어 최대 사양은 조건부로 기록. 무료 상업 이용은 운영사 안내 기준. 2026-11-30 운영사 공개 홈페이지·공식 정책 문서 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 7,
+        "sources": [
+          "https://loremotion.com/",
+          "https://loremotion.com/generate/",
+          "https://loremotion.com/pricing/"
+        ],
+        "checked": "2026-11-30",
+        "current": true
+      }
+    },
+    {
+      "key": "20261130-nanopanda-seven-day25-expiring-checkin-clean",
+      "kind": "new",
+      "summary": "Nano Panda 신규 무료 출석 크레딧: 7일 연속 총 25크레딧, 각 보상 7일 만료, 무료 영상 무워터마크. 모델별 비용 공개 페이지에서 미확인으로 무료 생성 편수 조건부.",
+      "observedAt": "2026-11-30",
+      "evidence": [
+        "https://nanopanda.ai/",
+        "https://nanopanda.ai/pricing"
+      ],
+      "site": {
+        "name": "Nano Panda — 7일 출석 25크레딧 무료 후보",
+        "url": "https://nanopanda.ai/",
+        "grade": "U",
+        "models": "Seedance 2.0 Mini/2.0/2.5, NanoPanda Fast, MiniMax H3/H3 Max/H3 Max Turbo, Veo 3.1 Fast/Pro 등 전체 카탈로그. 무료 잔액으로 실제 가능한 모델·길이·해상도는 미확인.",
+        "grant": "회원 출석 3/3/4/3/3/3/6 크레딧(7일 총 25). 보너스 크레딧으로 영상 생성 가능하다고 안내, 무료 영상 무워터마크 및 다운로드 안내. 가입 보너스·카드 필요 여부·영상별 비용 미공개.",
+        "cycle": "매일 미국 태평양 시간 자정, 7일 주기 반복, 결석 시 1일차 재시작. 각 보상 수령 후 7일 만료.",
+        "notes": "가격표의 유료 일회성 구매 크레딧 무기한과 달리 무료 출석 보상은 7일 만료. 실제 생성 화면 견적이 공개 HTML에서 확인되지 않아 25크레딧으로 한 편 이상 가능한지 단정하지 않음. 실패 확정 시 기존 유효기간의 원래 크레딧으로 환원 안내. 2026-11-30 운영사 공개 홈페이지·공식 정책 문서 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 32,
+        "sources": [
+          "https://nanopanda.ai/",
+          "https://nanopanda.ai/pricing"
+        ],
+        "checked": "2026-11-30",
+        "current": true
+      }
+    },
+    {
+      "key": "20261130-yovid-guest-30day-device-network-japan-guide",
+      "kind": "changed",
+      "summary": "Yovid 11월 26일 일본 시장 대상 운영사 가이드에 비회원 체험 기기·네트워크당 30일 1회, 회원은 1인 1회, 무료 미리보기 대기 최대 90초, 다운로드 로그인 필수 명시. 한국 동일 적용 여부는 미확인.",
+      "observedAt": "2026-11-30",
+      "evidence": [
+        "https://yovid.ai/blog/free-ai-video-generation-japan",
+        "https://yovid.ai/",
+        "https://yovid.ai/pricing"
+      ],
+      "site": {
+        "name": "Yovid — 일본 안내 기준 비회원 30일 제한·다운로드 조건",
+        "url": "https://yovid.ai/",
+        "grade": "B",
+        "models": "Seedance 2.0 Mini 480p·4초·오디오 T2V/I2V. 720p 4초 10크레딧으로 무료 5크레딧 초과.",
+        "grant": "비회원 5크레딧 상당 워터마크 미리보기 1편, 다운로드는 무료 로그인 필요; 가입 잔액 5크레딧에서 비회원 사용분 차감. 무료 상업 이용 불가, 무카드. 일본 대상 가이드의 비회원 대기 최대 90초.",
+        "cycle": "일본 시장 안내 기준 비회원 기기·네트워크당 30일 1회, 회원 1인 1회. 회원 무료 재충전 없음. 한국 동일 조건은 미확인.",
+        "notes": "기존 20261123-yovid-no-signup-guest-480p4s-watermark-login-clean-android-exclusion 대조. 기존 Android 제외 조건 유지. 11월 26일 게시·확인된 운영사 일본 시장 가이드에 새로 구체화된 30일 제한이며 이를 계정 월간 무료 충전으로 해석하지 않음. 다른 지역 동일 적용 근거 없음. 2026-11-30 운영사 공개 홈페이지·공식 정책 문서 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 21,
+        "sources": [
+          "https://yovid.ai/blog/free-ai-video-generation-japan",
+          "https://yovid.ai/",
+          "https://yovid.ai/pricing"
+        ],
+        "checked": "2026-11-30",
         "current": true
       }
     }
