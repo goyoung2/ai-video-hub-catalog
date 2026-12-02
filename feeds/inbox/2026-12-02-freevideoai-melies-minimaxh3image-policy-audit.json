@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T00:35:17Z",
+  "entries": [
+    {
+      "key": "20261202-freevideoaiapp-daily5-h3-audio-i2v6-watermark",
+      "kind": "changed",
+      "summary": "FreeVideo AI의 기존 11월 21일 정책 대비 무료 인증 회원 일일 출석 5크레딧(7일 유효) 추가, H3 Standard I2V/첫·끝 프레임 5초 8→6크레딧, 10초 8·15초 12크레딧, 네이티브 오디오 포함으로 정정. 미결제 계정 무료 다운로드는 모서리 워터마크 포함으로 변경.",
+      "evidence": [
+        "https://freevideoai.app/",
+        "https://freevideoai.app/pricing",
+        "https://freevideoai.app/faq"
+      ],
+      "site": {
+        "name": "FreeVideo AI — H3 Standard 출석형 무료·워터마크 정책 변경",
+        "url": "https://freevideoai.app/",
+        "grade": "B",
+        "models": "MiniMax H3 Standard T2V/I2V/첫·끝 프레임 동일 단가: 5초 6, 10초 8, 15초 12크레딧. 네이티브 오디오·24fps MP4, 워크플로가 실제 해상도 결정(예시 864×480/480×864). H3 Image 1크레딧/장 공유 잔액. 34개 Cloud 모델은 구매 잔액 전용.",
+        "grant": "적격 신규 Google 계정 가입 60크레딧(30일 유효) 유지. 무료 인증 계정 출석 시 UTC 하루 5크레딧 추가. 카드 불필요. 무료 미결제 계정 MP4에 자체 모서리 워터마크; 유료 주문 후 과거 및 신규 결과물의 무워터마크 다운로드 개방.",
+        "cycle": "가입 1회, 출석은 UTC 일일 1회 수동 수령, 개별 보상 7일 유효. 유료 회원은 로그인 시 자동 지급.",
+        "notes": "기존 20261121-freevideoaiapp-h3standard-60welcome-6t2v-8i2v-30days와 비교. 출석만 30일간 150크레딧을 만료 전 모두 사용하면 5초 영상 25편 또는 15초 12편 상당(가입 보상 별도). 상업적 권리는 모델·입력물 조건에 따름. 2026-12-02 운영사 공개 홈페이지·생성기·가격표 또는 FAQ 직접 열람. 실제 회원가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 13,
+        "sources": [
+          "https://freevideoai.app/",
+          "https://freevideoai.app/pricing",
+          "https://freevideoai.app/faq"
+        ],
+        "checked": "2026-12-02",
+        "current": true
+      },
+      "observedAt": "2026-12-02"
+    },
+    {
+      "key": "20261202-meliesai-seedance20mini-4credits-480p4s-clean",
+      "kind": "new",
+      "summary": "Melies AI 독립 사이트 Google 가입 4크레딧, Seedance 2.0 Mini 480p·4초·오디오 포함 무워터마크 MP4 1편 상당. 최초 1인 1회.",
+      "evidence": [
+        "https://meliesai.com/",
+        "https://meliesai.com/models/seedance-2-0",
+        "https://meliesai.com/pricing"
+      ],
+      "site": {
+        "name": "Melies AI — Seedance 2.0 Mini 첫 영상 무료",
+        "url": "https://meliesai.com/",
+        "grade": "B",
+        "models": "Seedance 2.0 Mini 480p·4초·네이티브 오디오, 생성기 기본 견적 4크레딧. T2V/I2V 선택 UI 제공. 상위 Seedance·Kling 등은 별도 단가.",
+        "grant": "Google 신규 가입 4크레딧으로 기본 설정 1편 상당. 무워터마크 MP4 안내. 무료 가입 카드 필요 여부와 무료 상업 이용권은 명시 확인되지 않음.",
+        "cycle": "1인 1회, 정기 무료 충전 없음. 무료 가입 보상 별도 만료 조건 미공개.",
+        "notes": "ByteDance 공식 서비스가 아닌 독립 API 이용 서비스. 가격표의 일반 Seedance 단가와 무료 Mini 기본 견적을 구분. 2026-12-02 운영사 공개 홈페이지·생성기·가격표 또는 FAQ 직접 열람. 실제 회원가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 22,
+        "sources": [
+          "https://meliesai.com/",
+          "https://meliesai.com/models/seedance-2-0",
+          "https://meliesai.com/pricing"
+        ],
+        "checked": "2026-12-02",
+        "current": true
+      },
+      "observedAt": "2026-12-02"
+    },
+    {
+      "key": "20261202-minimaxh3imageorg-welcome120-daily60to120-omni90-conditional",
+      "kind": "new",
+      "summary": "MiniMax H3 Image 독립 서비스 가입 120크레딧과 일일 출석 60~120크레딧 안내. 기본 영상 Omni Flash 720p·6초 90크레딧 표기. 무료 플랜은 일부 스타터 모델만 허용하여 해당 영상 접근은 조건부.",
+      "evidence": [
+        "https://minimax-h3-image.org/ai-video",
+        "https://minimax-h3-image.org/pricing"
+      ],
+      "site": {
+        "name": "MiniMax H3 Image (.org) — 출석 무료 영상 후보",
+        "url": "https://minimax-h3-image.org/ai-video",
+        "grade": "U",
+        "models": "공개 생성기 기본 Omni Flash 720p·6초 90크레딧. MiniMax H3, Veo, Kling, Seedance 등 소개되나 무료 플랜 허용 모델 명단 미공개.",
+        "grant": "가입 120크레딧 및 연속 출석에 따른 일일 60~120크레딧. 무료 플랜 결제 없음, 제한된 스타터 모델만 접근. 무료 잔액으로 기본 Omni Flash 생성 가능한지는 미확인. 워터마크 및 카드 등록 필요 여부 명시 없음.",
+        "cycle": "가입 1회, 출석 UTC 하루 1회. 보상 누적·만료 조건 미공개. 무료 플랜 결과물 3일 보관.",
+        "notes": "운영사 자체 영상 FAQ와 생성기 견적 확인. 해당 사이트는 모델 제공사와 무관하다고 명시. 120 가입 크레딧은 표시 단가 90보다 높지만 무료 모델 접근 조건이 불명확하여 실제 무료 생성 편수 확정하지 않음. 2026-12-02 운영사 공개 홈페이지·생성기·가격표 또는 FAQ 직접 열람. 실제 회원가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드·워터마크 실물 검사는 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 38,
+        "sources": [
+          "https://minimax-h3-image.org/ai-video",
+          "https://minimax-h3-image.org/pricing"
+        ],
+        "checked": "2026-12-02",
+        "current": true
+      },
+      "observedAt": "2026-12-02"
+    }
+  ]
+}
