@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:10:49.955Z",
+  "generatedAt": "2026-12-04T00:12:01.086Z",
   "entries": [
     {
       "key": "20261020-kavel-free",
@@ -5340,6 +5340,93 @@
         "checked": "2026-12-03",
         "current": true,
         "priority": 21
+      }
+    },
+    {
+      "key": "20261204-mindforgeai-h3-pinkcherry-three-daily-15s-sd",
+      "kind": "new",
+      "summary": "MiniMax H3 및 PinkCherry H3 v1.5 무료 공개 베타. 네트워크당 일일 3회 제출, 최대 약 15초 SD 무음, 자체 브랜드 오버레이 없음 안내.",
+      "observedAt": "2026-12-04",
+      "evidence": [
+        "https://mindforgeai.app/free-ai-video",
+        "https://mindforgeai.app/free-text-to-video",
+        "https://mindforgeai.app/product-facts",
+        "https://mindforgeai.app/pinkcherry-h3"
+      ],
+      "site": {
+        "name": "Mind Forge AI — H3·PinkCherry H3 무료 공개 베타",
+        "url": "https://mindforgeai.app/free-ai-video",
+        "grade": "A",
+        "models": "MiniMax H3 T2V/I2V 및 PinkCherry H3 v1.5 커뮤니티 파인튜닝. H3 896×512 또는 512×896, 24fps, 약 5/10/15초, 무음 SD MP4.",
+        "grant": "네트워크당 3회 제출/UTC 일, 모델 및 입력 방식 간 공유. 무가입·무카드. 자체 브랜드 오버레이 미추가, 다운로드 UI 안내.",
+        "cycle": "매일 00:00 UTC 기준, 공용 GPU 슬롯 및 동시 1작업 제한.",
+        "notes": "공용 일일 한도는 현재 기본 생성기 및 제품 설명 100회, PinkCherry 전용 페이지 50회로 상충. 3회는 성공 편수가 아닌 제출 횟수. HD/2K·오디오 불가. 실제 파일 및 상업적 이용 조건은 별도 확인. 2026-12-04 운영사 공개 페이지·FAQ/공식 도움말 직접 열람. 실제 가입·로그인·영상 생성·MP4 다운로드·워터마크 실물 확인은 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 15,
+        "sources": [
+          "https://mindforgeai.app/free-ai-video",
+          "https://mindforgeai.app/free-text-to-video",
+          "https://mindforgeai.app/product-facts",
+          "https://mindforgeai.app/pinkcherry-h3"
+        ],
+        "checked": "2026-12-04",
+        "current": true
+      }
+    },
+    {
+      "key": "20261204-videobyprompt-guest-one-account-five-1080p-conditional",
+      "kind": "new",
+      "summary": "비회원 하루 1편 및 무료 회원 하루 최대 5편 안내. 4~30초, 최대 1080p, 자체 워터마크 미추가 주장; 무료 모델별 해상도 및 실제 한도 미검증.",
+      "observedAt": "2026-12-04",
+      "evidence": [
+        "https://videobyprompt.com/"
+      ],
+      "site": {
+        "name": "VideoByPrompt — 일일 무료 영상 후보",
+        "url": "https://videobyprompt.com/",
+        "grade": "U",
+        "models": "기본 LTX-2.3 HD, MiniMax H3·Wan 2.2 등 선택 안내. T2V/I2V, 480p/720p/1080p 및 4~30초 설정 표시; 무료 모델별 사양/음성 지원 미확인.",
+        "grant": "홈페이지 가이드 비회원 1편/일, FAQ 무료 회원 최대 5편/일, 무카드, 자체 워터마크 미추가 및 MP4 다운로드 안내.",
+        "cycle": "매일 안내, 정확한 갱신 시각 미공개. 비회원 결과 30분 보관, 무료 회원 라이브러리 500MB.",
+        "notes": "무료 플랜 표에는 비회원 여부와 별개로 5편/일이라고도 표시하여 로그인별 정확한 한도는 미검증. H3/1080p/30초 동시 무료 출력 가능성을 확정하지 않음. 약관 페이지 직접 열람 실패로 상업 이용 조건 미확인. 2026-12-04 운영사 공개 페이지·FAQ/공식 도움말 직접 열람. 실제 가입·로그인·영상 생성·MP4 다운로드·워터마크 실물 확인은 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 30,
+        "sources": [
+          "https://videobyprompt.com/"
+        ],
+        "checked": "2026-12-04",
+        "current": true
+      }
+    },
+    {
+      "key": "20261204-googlevids-seed8-omni12-monthly60-seconds",
+      "kind": "changed",
+      "summary": "Google Vids 기존 개인 계정 월 6클립 기록을 공식 도움말 월 60초로 정정. 11월 5일 Omni 1.2 Flash 출시 공지는 월 최대 15초 영상 3편을 별도로 안내.",
+      "observedAt": "2026-12-04",
+      "evidence": [
+        "https://support.google.com/docs/answer/15609411?hl=en",
+        "https://support.google.com/docs/answer/15609411?hl=ko",
+        "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+        "https://support.google.com/docs/answer/16143507?hl=en-IN",
+        "https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/"
+      ],
+      "site": {
+        "id": "seed_8",
+        "name": "Google Vids",
+        "url": "https://support.google.com/docs/answer/15609411?hl=en",
+        "grade": "A",
+        "models": "Gemini Omni 1.2 Flash (2026-11-05 공식 발표). 공식 영상 생성 도움말 720p/1080p, 24fps, 16:9/9:16.",
+        "grant": "개인 Google 계정 월 AI 영상 60초(일부 AI 편집 제한), AI 아바타 월 6회 및 기타 AI 기능 월 50크레딧 별도 표기. 11월 5일 출시 공지의 15초 영상 월 3편(45초)과 상세 적용 범위 차이 있음.",
+        "cycle": "매월 1일 00:00 PT 초기화, 이월 및 타인과 공유 불가.",
+        "notes": "기존 카탈로그 월 6클립/아바타 공유 안내 정정. 60초를 15초 4편으로 확정하지 않음. 9월 23일 공식 공지는 1080p 무료 생성 및 디지털 워터마크를 안내. 현재 무료 계정의 1080p 선택, 다운로드 및 시각적 워터마크 상태는 미검증. 유료 Gemini 앱 영상 생성과 별도 서비스. 2026-12-04 운영사 공개 페이지·FAQ/공식 도움말 직접 열람. 실제 가입·로그인·영상 생성·MP4 다운로드·워터마크 실물 확인은 수행하지 않음. 관찰일은 정책 시행일과 다를 수 있음.",
+        "priority": 8,
+        "sources": [
+          "https://support.google.com/docs/answer/15609411?hl=en",
+          "https://support.google.com/docs/answer/15609411?hl=ko",
+          "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+          "https://support.google.com/docs/answer/16143507?hl=en-IN",
+          "https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids/"
+        ],
+        "checked": "2026-12-04",
+        "current": true
       }
     }
   ]
