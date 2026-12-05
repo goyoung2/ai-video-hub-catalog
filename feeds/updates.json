@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T00:12:01.086Z",
+  "generatedAt": "2026-12-05T00:54:05.664Z",
   "entries": [
     {
       "key": "20261020-kavel-free",
@@ -5427,6 +5427,118 @@
         ],
         "checked": "2026-12-04",
         "current": true
+      }
+    },
+    {
+      "key": "20261205-rpdcreate-welcome5-weekly28-public-watermark",
+      "kind": "new",
+      "summary": "가입 5크레딧과 일일 출석 주 최대 28크레딧. Vidu Q4 I2V 720p·5초 20크레딧, Pika 2.2/Hailuo/PixVerse T2V 5초 예시 15크레딧. 무료 생성물 공개 및 워터마크 포함.",
+      "observedAt": "2026-12-05",
+      "evidence": [
+        "https://rpdcreate.com/",
+        "https://rpdcreate.com/pricing"
+      ],
+      "site": {
+        "name": "RPD Create — 출석형 무료 멀티모델",
+        "url": "https://rpdcreate.com/",
+        "grade": "B",
+        "models": "Vidu Q4 I2V 720p·5초 20크레딧; Wan 2.6 T2V 720p·5초 30, Pika 2.2/Hailuo/PixVerse T2V 5초 예시 15, Kling 3.0 T2V 5초 30. 실제 견적 변동 가능.",
+        "grant": "가입 5, 일일 출석 주 최대 28크레딧. 무카드, 무료 워터마크 및 Explore 공개. 편집 프로젝트 내보내기 최대 5분.",
+        "cycle": "일일 출석, 주 최대 28; 무료 적립분 만료·이월 및 초기화 시각 미공개.",
+        "notes": "가입분만으로 위 영상 예시 비용을 충당하지 못함. 가입+주간 출석 합계 33 사용 가능 시 15크레딧 영상 2편 또는 Vidu 1편 상당. 5분은 편집 내보내기 한도. 무료 생성물 공개에 유의. 2026-12-05 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드 및 워터마크 실물 검사 미실시. 관찰일은 출시·정책 시행일을 뜻하지 않음.",
+        "sources": [
+          "https://rpdcreate.com/",
+          "https://rpdcreate.com/pricing"
+        ],
+        "checked": "2026-12-05",
+        "current": true,
+        "priority": 30
+      }
+    },
+    {
+      "key": "20261205-flaq-h3-free-tool-no-signup-conditional",
+      "kind": "new",
+      "summary": "전용 무료 생성기 MiniMax H3 오디오 포함 영상, 무가입·무워터마크·무제한 홍보. 정량 한도·해상도·길이 미공개. 별도 API 및 오픈소스 템플릿은 API 크레딧 필요.",
+      "observedAt": "2026-12-05",
+      "evidence": [
+        "https://flaq.ai/free-ai-video-generator/",
+        "https://flaq.net/ai-media-creator/"
+      ],
+      "site": {
+        "name": "Flaq.ai — MiniMax H3 무료 도구 후보",
+        "url": "https://flaq.ai/free-ai-video-generator/",
+        "grade": "U",
+        "models": "MiniMax H3 T2V 및 시작·종료 프레임 기반 영상, 오디오 포함 안내. 무료 생성기 비율 선택 및 생성 버튼 표시.",
+        "grant": "전용 페이지 무가입·무워터마크·무제한 생성 주장. 실제 할당량·결제카드 요구 여부 미검증.",
+        "cycle": "반복 무료 홍보, 정량 제한/갱신 시각 미공개.",
+        "notes": "별도 flaq.net 오픈소스 AI Media 템플릿은 Client Key와 API 크레딧 필요. 전용 무료 도구와 API를 구분하며 예제 10초를 무료 출력 보장으로 해석하지 않음. 2026-12-05 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드 및 워터마크 실물 검사 미실시. 관찰일은 출시·정책 시행일을 뜻하지 않음.",
+        "sources": [
+          "https://flaq.ai/free-ai-video-generator/",
+          "https://flaq.net/ai-media-creator/"
+        ],
+        "checked": "2026-12-05",
+        "current": true,
+        "priority": 24
+      }
+    },
+    {
+      "key": "20261205-1minai-daily15000-video-no-watermark-conditional",
+      "kind": "new",
+      "summary": "12월 1·3일 공식 영상 가이드: 방문 15,000크레딧/일, AI Circle 반응 추가 15,000/일, 연속 반응 보상. 무료 영상 무워터마크·무카드 안내. 모델별 비용 미확인.",
+      "observedAt": "2026-12-05",
+      "evidence": [
+        "https://1min.ai/ai-video-generator",
+        "https://1min.ai/pricing",
+        "https://1min.ai/free-ai-video-generator",
+        "https://1min.ai/credit-calculator",
+        "https://1min.ai/free-credits"
+      ],
+      "site": {
+        "name": "1min.AI — 일일 보상 무료 영상 후보",
+        "url": "https://1min.ai/ai-video-generator",
+        "grade": "U",
+        "models": "Kling, Veo 3.1, Seedance 2.5, Wan, Hailuo 등 T2V/I2V/참조 영상 안내. 개별 무료 모델 접근 및 비용 미확인.",
+        "grant": "방문 일 15,000, AI Circle 게시물 10개 반응 일 15,000 추가, 연속 반응 7일 30,000/30일 1,000,000. 공용 잔액. 무카드·무료 영상 무워터마크 안내.",
+        "cycle": "일일 방문/반응, 연속 보상. Free 저장 3일; 보상별 만료·갱신 시각 미확인.",
+        "notes": "가격표 Free는 제한된 도구 접근. 가이드 비가입 AI Studio 사용 안내와 회원 보상은 구분. 계산기 Free 450K 표기를 가입 지급량으로 해석하지 않음. 모델별 비용 및 무료 편수 정량 확인 불가. 2026-12-05 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드 및 워터마크 실물 검사 미실시. 관찰일은 출시·정책 시행일을 뜻하지 않음.",
+        "sources": [
+          "https://1min.ai/ai-video-generator",
+          "https://1min.ai/pricing",
+          "https://1min.ai/free-ai-video-generator",
+          "https://1min.ai/credit-calculator",
+          "https://1min.ai/free-credits"
+        ],
+        "checked": "2026-12-05",
+        "current": true,
+        "priority": 31
+      }
+    },
+    {
+      "key": "20261205-xpilot-one-free-course-video-720p-watermark",
+      "kind": "new",
+      "summary": "공식 가격표 무료 교육·강의 영상 1편, 무카드, FAQ 720p·워터마크 MP4. 문서 기반 장면·내레이션 조립형이며 Veo 무료 제공으로 해석하지 않음.",
+      "observedAt": "2026-12-05",
+      "evidence": [
+        "https://www.x-pilot.ai/price",
+        "https://www.x-pilot.ai/resources/faq",
+        "https://www.x-pilot.ai/products/free-tools"
+      ],
+      "site": {
+        "name": "X-Pilot — 교육용 완성 영상 첫 1편",
+        "url": "https://www.x-pilot.ai/price",
+        "grade": "B",
+        "models": "문서/PPT/PDF/텍스트 기반 AI 장면 구성, 시각화, TTS 및 프로그램 렌더링. 무료 720p MP4. Veo/3D/AI 이미지 복합 영상은 유료 Professional 이상 설명.",
+        "grant": "무료 영상 1편, 카드 불필요, 720p 워터마크 포함. 무료 길이 미공개.",
+        "cycle": "최초 1회 체험 안내, 반복 갱신 미명시.",
+        "notes": "입력 유형별 1편씩이 아니라 하나의 공유 체험. 일반 실사 생성형 클립과 구분. 2026-12-05 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 잔액 수령·영상 생성·MP4 다운로드 및 워터마크 실물 검사 미실시. 관찰일은 출시·정책 시행일을 뜻하지 않음.",
+        "sources": [
+          "https://www.x-pilot.ai/price",
+          "https://www.x-pilot.ai/resources/faq",
+          "https://www.x-pilot.ai/products/free-tools"
+        ],
+        "checked": "2026-12-05",
+        "current": true,
+        "priority": 62
       }
     }
   ]
