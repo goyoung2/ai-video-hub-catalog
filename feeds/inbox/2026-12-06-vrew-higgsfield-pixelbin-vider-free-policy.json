@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:28:35Z",
+  "entries": [
+    {
+      "key": "20261206-vrew-monthly200-five-video-download",
+      "kind": "changed",
+      "summary": "Vrew 12월 1일 요금제 개편 이후 공식 Free 가격표 AI Video 월 최대 1편→5편, 월 200 공용 크레딧 유지 및 AI 이미지·영상 다운로드 Free 포함 확인. 무워터마크는 Light 혜택.",
+      "observedAt": "2026-12-06",
+      "evidence": [
+        "https://vrew.ai/en/",
+        "https://vrew.ai/en/payment/pricepolicy",
+        "https://docs.channel.io/vrew-us/en/articles/December-1-plan-changes-Your-current-subscription-stays-the-same-4079d426"
+      ],
+      "site": {
+        "name": "Vrew — 월 5편 무료 AI Video",
+        "url": "https://vrew.ai/en/",
+        "grade": "B",
+        "models": "Vrew AI Video 및 텍스트 기반 영상 제작(3천 자/편); 모델·해상도·길이별 무료 단가는 미확인.",
+        "grant": "월 200 공용 크레딧으로 AI Video 최대 5편, AI 이미지·영상 다운로드 무료 플랜에 표시. 카드 불필요. 무워터마크는 Light 이상 혜택.",
+        "cycle": "매월 200크레딧; 다른 AI 기능과 공유.",
+        "notes": "이전 20261116-vrew-free-200monthly-ai-video-one-download-uncertain 보완. 5편은 크레딧을 전량 영상에 쓰는 상한이지 별도 지급량이 아님. 12월 1일 공식 개편 공지에서 AI Video 기존 할인 종료와 정규 크레딧 단가 인하를 안내하나 무료 상한의 정확한 변경 시각은 특정하지 않음. 무료 다운로드 포함 표기와 실제 파일 출력은 구분. 2026-12-06 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 조사일은 정책 시행일과 다를 수 있음.",
+        "priority": 20,
+        "sources": [
+          "https://vrew.ai/en/",
+          "https://vrew.ai/en/payment/pricepolicy",
+          "https://docs.channel.io/vrew-us/en/articles/December-1-plan-changes-Your-current-subscription-stays-the-same-4079d426"
+        ],
+        "checked": "2026-12-06",
+        "current": true
+      }
+    },
+    {
+      "key": "20261206-higgsfield-seed73-welcome10-conditional",
+      "kind": "changed",
+      "summary": "기존 제외 seed_73: 공식 AI Video FAQ 신규 가입 10크레딧 일회성 명시. 무료 영상 모델 접근·단가 미검증으로 U등급 후보; 일일·월간 지급 없음.",
+      "observedAt": "2026-12-06",
+      "evidence": [
+        "https://higgsfield.ai/ai-video",
+        "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include"
+      ],
+      "site": {
+        "id": "seed_73",
+        "name": "Higgsfield",
+        "url": "https://higgsfield.ai/",
+        "grade": "U",
+        "models": "Kling, Seedance, Wan, H3 등은 전체 서비스 지원 모델이며 무료 플랜 접근 가능 모델과 10크레딧 내 영상 생성 가능 여부 미확인.",
+        "grant": "신규 가입 10크레딧 1회 공식 AI Video FAQ 안내. 무료 플랜 동시 작업 1개; 가시적 워터마크가 붙을 수 있음. 카드·가입 보상 만료 미공개.",
+        "cycle": "가입 일회성; 일일·월간 무료 크레딧 없음.",
+        "notes": "2026-11-11 공식 Free 도움말은 제한 모델, 추가 크레딧 팩 구매에 유료 구독 필요, 무료 생성물의 워터마크는 업그레이드 후에도 유지, 기본 비공개라고 안내. 가입 크레딧 존재가 반드시 영상 1편 생성 가능하다는 뜻은 아님. 기존 X에서 조건부 U로 제안. 2026-12-06 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 조사일은 정책 시행일과 다를 수 있음.",
+        "priority": 30,
+        "sources": [
+          "https://higgsfield.ai/ai-video",
+          "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include"
+        ],
+        "checked": "2026-12-06",
+        "current": true
+      }
+    },
+    {
+      "key": "20261206-pixelbin-faceless-720p4s-clean-guest",
+      "kind": "new",
+      "summary": "Pixelbin 공식 Faceless 도구 FAQ에 비회원 720p·4초 영상 무워터마크 다운로드 안내. 운영사 가이드 및 가격표에서 별도 가입 10크레딧 확인.",
+      "observedAt": "2026-12-06",
+      "evidence": [
+        "https://www.pixelbin.io/ai-tools/faceless-video",
+        "https://www.pixelbin.io/blog/generate-faceless-videos-using-ai",
+        "https://www.pixelbin.io/pricing"
+      ],
+      "site": {
+        "name": "Pixelbin — 비회원 Faceless 영상 720p·4초",
+        "url": "https://www.pixelbin.io/ai-tools/faceless-video",
+        "grade": "B",
+        "models": "Faceless T2V 도구는 Google Veo 3.1 엔진을 소개. 무료 720p·4초; 오디오 토글 안내. 구체 모델 버전 및 무료 오디오 출력 미검증.",
+        "grant": "비회원 무료 4초·720p 영상 다운로드, 브랜드 워터마크 없음 안내. 결제 없이 체험. 별도 계정 가입 10크레딧은 가격표 기준이며 중복 사용 가능 여부 미확인.",
+        "cycle": "비회원 반복 한도·갱신 시각 미공개; 가입 10크레딧 갱신·만료 미공개.",
+        "notes": "공식 Faceless 도구 및 10월 30일 운영사 가이드에서 구체 무료 사양 확인. 일반 video-generator 페이지 직접 열람은 실패하여 그 페이지의 무료 모델 목록·월간 지급 주장은 채택하지 않음. 가격표 Seedance 1.0 Lite/Fast 2CR·Veo 3 10CR 단가 표기와 유료 플랜 환산량이 다르므로 가입 잔액으로 생성 가능한 편수 확정 금지. 실제 무료 경로에 1080p/4K 모델이 포함된다고 주장하지 않음. 2026-12-06 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 조사일은 정책 시행일과 다를 수 있음.",
+        "priority": 18,
+        "sources": [
+          "https://www.pixelbin.io/ai-tools/faceless-video",
+          "https://www.pixelbin.io/blog/generate-faceless-videos-using-ai",
+          "https://www.pixelbin.io/pricing"
+        ],
+        "checked": "2026-12-06",
+        "current": true
+      }
+    },
+    {
+      "key": "20261206-vider-unlimited-guest-watermark",
+      "kind": "new",
+      "summary": "Vider.ai 공식 T2V/I2V FAQ와 약관에 무가입 반복 무료, 워터마크 포함, 최대 24시간 파일 보관 안내. T2V 동시 작업 1개 및 공용 대기열.",
+      "observedAt": "2026-12-06",
+      "evidence": [
+        "https://vider.ai/index.html",
+        "https://vider.ai/text-to-video.html",
+        "https://vider.ai/terms-of-service.html"
+      ],
+      "site": {
+        "name": "Vider.ai — 비회원 반복 무료 T2V/I2V",
+        "url": "https://vider.ai/index.html",
+        "grade": "B",
+        "models": "기본 T2V/I2V 모델 이름·해상도·정확한 길이 미공개. T2V 화면 비율 16:9/9:16/1:1 및 길이 조절 안내.",
+        "grant": "비회원 무제한 무료라는 운영사 안내; 카드 불필요 경로. T2V 동시 1작업 및 대기열. 무료 파일 워터마크 포함, 상업 이용 가능 안내.",
+        "cycle": "정량 일일·월간 상한 또는 크레딧 갱신 미공개; 반복 무료 주장.",
+        "notes": "I2V 홈페이지 사용자 후기의 무워터마크 표현과 공식 FAQ 상충; T2V/I2V FAQ의 워터마크 포함을 우선. 약관상 파일 최대 1일 보관. 생성기 백엔드 실제 운영 및 무제한 여부 미검증. 2026-12-06 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 조사일은 정책 시행일과 다를 수 있음.",
+        "priority": 46,
+        "sources": [
+          "https://vider.ai/index.html",
+          "https://vider.ai/text-to-video.html",
+          "https://vider.ai/terms-of-service.html"
+        ],
+        "checked": "2026-12-06",
+        "current": true
+      }
+    }
+  ]
+}
