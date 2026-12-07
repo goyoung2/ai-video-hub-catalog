@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T00:38:23Z",
+  "entries": [
+    {
+      "key": "20261207-krea-seed72-ltx2-512p5s-two-daily",
+      "kind": "changed",
+      "summary": "기존 제외 seed_72: 공식 요금 비교표 Free 열 LTX-2 19B 512p·5초 약 2편/일 명시. 일일 100 compute units, 무카드, 무료 영상 무워터마크·개인 이용 안내. X에서 B 재분류 제안.",
+      "evidence": [
+        "https://www.krea.ai/pricing",
+        "https://www.krea.ai/features/ai-video-generator"
+      ],
+      "site": {
+        "id": "seed_72",
+        "name": "Krea",
+        "url": "https://www.krea.ai/",
+        "grade": "B",
+        "models": "LTX-2 19B 512p·5초 공식 Free 비교표. Seedance 2.5·MiniMax H3·Veo 등은 무료 포함으로 간주하지 않음.",
+        "grant": "100 compute units/일, LTX-2 19B 512p·5초 약 2편/일(가격표 추정치; 다른 AI 기능과 잔액 공유). 카드 불필요. 운영사 FAQ 무료 영상 워터마크 없음, 개인 이용 한정.",
+        "cycle": "매일; 정확한 갱신 시각·이월 미확인.",
+        "notes": "요금표 비교 테이블 Free 열에 LTX-2 19B 약 2 videos/day 명시. 요금제 요약에 일부 접근 항목이 누락되거나 표시 형태가 불명확하므로 전체 모델 접근으로 해석하지 않음. 별도 영상 FAQ도 무료 모델 접근 및 무워터마크를 명시. 2026-12-07 운영사 공개 홈페이지·가격표·FAQ 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일 또는 출시일과 다를 수 있음.",
+        "priority": 7,
+        "sources": [
+          "https://www.krea.ai/pricing",
+          "https://www.krea.ai/features/ai-video-generator"
+        ],
+        "checked": "2026-12-07",
+        "current": true
+      },
+      "observedAt": "2026-12-07"
+    },
+    {
+      "key": "20261207-morphstudio-monthly75-wan225b-720p",
+      "kind": "new",
+      "summary": "Morph Studio 공식 가격표 월 75 무료 크레딧, Wan 2.2 5B 720p T2V 월 약 1편. 이전 색인 및 한국어 가격표의 Seedance 1.0 Pro Fast 월 3편 표기는 현재 영문 가격표에서 N/A로 바뀌어 최신 영문 기준 채택.",
+      "evidence": [
+        "https://www.morphstudio.com/pricing",
+        "https://www.morphstudio.com/ko/pricing",
+        "https://www.morphstudio.com/"
+      ],
+      "site": {
+        "name": "Morph Studio — Wan 2.2 5B 월간 무료",
+        "url": "https://www.morphstudio.com/pricing",
+        "grade": "B",
+        "models": "Wan 2.2 5B 720p T2V 약 1편/월. 무료 영상 길이 및 I2V 모델별 사양 미확인. 현재 영문 가격표 Seedance 1.0 Pro Fast 및 Seedance 2.5 Free N/A.",
+        "grant": "월 75 공용 크레딧, Wan 2.2 5B 720p 약 1편. 결과물 보관 90일, 실패 생성 크레딧 미차감 안내. 워터마크·카드·다운로드 조건 미공개. 상업 이용은 유료 Basic 이상에 명시.",
+        "cycle": "매월; 정확한 갱신 시각·이월 미확인.",
+        "notes": "Morphic(morphic.com)와 별개의 서비스. 한국어 가격표와 이전 영문 색인에는 Seedance 1.0 Pro Fast 3편/월 표시가 있으나 최신 영문 직접 열람은 N/A, Wan 2.2 5B 720p 1편 명시. 두 모델의 무료 수량 합산 금지. 2026-12-07 운영사 공개 홈페이지·가격표·FAQ 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일 또는 출시일과 다를 수 있음.",
+        "priority": 24,
+        "sources": [
+          "https://www.morphstudio.com/pricing",
+          "https://www.morphstudio.com/ko/pricing",
+          "https://www.morphstudio.com/"
+        ],
+        "checked": "2026-12-07",
+        "current": true
+      },
+      "observedAt": "2026-12-07"
+    },
+    {
+      "key": "20261207-reelsdk-two-daily-1080p-clean-shorts",
+      "kind": "new",
+      "summary": "ReelSDK 공식 무료 도구 및 가격표: 비회원 하루 2편 30·45·60초 세로 FHD 영상, 무료 계정으로 무워터마크 다운로드 가능 안내. 가입 $0.50 크레딧으로 추가 1편. AI 이미지·카메라 이동·TTS·자막 조립형.",
+      "evidence": [
+        "https://reelsdk.com/tools/ai-video-generator-no-watermark",
+        "https://reelsdk.com/pricing"
+      ],
+      "site": {
+        "name": "ReelSDK — 일일 무료 세로형 AI 쇼츠",
+        "url": "https://reelsdk.com/tools/ai-video-generator-no-watermark",
+        "grade": "B",
+        "models": "AI 이미지 장면에 카메라 이동·내레이션·자막·음악을 합성하는 완성형 쇼츠; 무료 도구 1080×1920 9:16 MP4, 30/45/60초. 생성형 모션 클립과 구분.",
+        "grant": "비회원 하루 2편 무료 생성, 무료 계정 가입 후 무워터마크 다운로드 안내. 카드 불필요. 가입 일회성 $0.50 크레딧(60초 이하 $0.30, 90초 이하 $0.45) 별도 1편 상당.",
+        "cycle": "매일 비회원 2편; 정확한 갱신 시각 미공개. 가입 크레딧 일회성.",
+        "notes": "12월 2일 갱신된 공식 도구 안내와 가격표 일치. 1080p는 정지 이미지·카메라 드리프트 기반 쇼츠 렌더 사양이며 1080p 생성형 동영상 모델이 아님. 상업 이용 및 결과물 보관 기간 미확인. 2026-12-07 운영사 공개 홈페이지·가격표·FAQ 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일 또는 출시일과 다를 수 있음.",
+        "priority": 48,
+        "sources": [
+          "https://reelsdk.com/tools/ai-video-generator-no-watermark",
+          "https://reelsdk.com/pricing"
+        ],
+        "checked": "2026-12-07",
+        "current": true
+      },
+      "observedAt": "2026-12-07"
+    }
+  ]
+}
