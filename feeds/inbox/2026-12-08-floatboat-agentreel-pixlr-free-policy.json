@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T00:12:56.925Z",
+  "entries": [
+    {
+      "key": "20261208-floatboat-h3free-daily420p4s-watermark",
+      "kind": "new",
+      "summary": "Floatboat 공식 생성기: H3 Free 하루 1편, 420p·4초, 비회원 생성 및 무료 로그인 후 다운로드, 소형 워터마크.",
+      "observedAt": "2026-12-08",
+      "evidence": [
+        "https://floatboat.ai/ai-video-generator/animation",
+        "https://floatboat.ai/ai-video-generator",
+        "https://floatboat.ai/ko/ai-video-generator/animation"
+      ],
+      "site": {
+        "name": "Floatboat — H3 Free 일일 무료",
+        "url": "https://floatboat.ai/ai-video-generator/animation",
+        "grade": "B",
+        "models": "H3 Free T2V/I2V, 420p·4초. 오디오 및 실제 모델 버전 미확인.",
+        "grant": "하루 1편, 비회원 생성 가능, 무료 로그인 후 다운로드. 소형 Floatboat 워터마크. 프레임·영상 7일 이내 삭제 안내. 카드 없이 비회원 생성 안내; 별도 가입 크레딧 수량 미공개.",
+        "cycle": "매일; 갱신 시각·페이지 간 공유 범위 미확인.",
+        "notes": "유료 480p~4K 및 30초는 무료에 포함하지 않음. 애니메이션·사진 애니메이션 경로의 일일 한도를 합산하지 않음. 2026-12-08 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "priority": 22,
+        "sources": [
+          "https://floatboat.ai/ai-video-generator/animation",
+          "https://floatboat.ai/ai-video-generator",
+          "https://floatboat.ai/ko/ai-video-generator/animation"
+        ],
+        "checked": "2026-12-08",
+        "current": true
+      }
+    },
+    {
+      "key": "20261208-agentreel-daily15-template-code-render-broll-trial",
+      "kind": "new",
+      "summary": "AgentReel 12월 6일 공식 문서: 일일 15크레딧으로 최대 30초 템플릿/코드 영상 렌더 1회, B-roll 첫 완성 영상 1회 무료. 일반 생성형 클립은 구매 필요.",
+      "observedAt": "2026-12-08",
+      "evidence": [
+        "https://agentreel.ai/docs/credits-and-pricing",
+        "https://agentreel.ai/docs/getting-started"
+      ],
+      "site": {
+        "name": "AgentReel — 템플릿·코드 영상 일일 무료",
+        "url": "https://agentreel.ai/docs/credits-and-pricing",
+        "grade": "B",
+        "models": "AI 템플릿·Code to Video 렌더, B-roll 편집 첫 1편. 일반 T2V/I2V 모델은 구매 필요(유료 전환 추천 보상 예외).",
+        "grant": "인증 가입 후 미구매 계정 하루 출석 15크레딧, 30초 이하 템플릿 또는 코드 렌더 15크레딧. B-roll 첫 완성 영상 1회 및 무료 수정 1회. 다운로드 추가 비용 없음 안내; 워터마크·해상도·카드 조건 미확인.",
+        "cycle": "매일 00:00 UTC 갱신 및 미사용 출석 잔액 만료, 첫 구매 이후 출석 보상 종료; B-roll 일회성.",
+        "notes": "12월 6일 갱신 공식 문서 기준. 생성형 모션 모델이 아닌 조립/코드 영상으로 구분. 템플릿 추가 내레이션·음악은 구매 필요. 초대 보상은 상대 첫 결제 조건이므로 기본 무료량 제외. 2026-12-08 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "priority": 49,
+        "sources": [
+          "https://agentreel.ai/docs/credits-and-pricing",
+          "https://agentreel.ai/docs/getting-started"
+        ],
+        "checked": "2026-12-08",
+        "current": true
+      }
+    },
+    {
+      "key": "20261208-pixlr-free-account-video-clean-export-conditional",
+      "kind": "new",
+      "summary": "Pixlr 공식 영상 FAQ 무료 계정 생성 및 무워터마크 HD MP4 안내. 가격표에는 무료 크레딧 지급량 미공개, 실제 무료 접근 조건 불명확.",
+      "observedAt": "2026-12-08",
+      "evidence": [
+        "https://pixlr.com/video-generator/",
+        "https://pixlr.com/pricing/"
+      ],
+      "site": {
+        "name": "Pixlr — 무료 영상 계정 후보",
+        "url": "https://pixlr.com/video-generator/",
+        "grade": "U",
+        "models": "FAQ Seedance Lite·Kling V2·Google Veo 소개, T2V/I2V. 실제 무료 모델, 해상도 및 길이 미확인.",
+        "grant": "무료 계정 생성 및 무워터마크 HD MP4 안내. 무료 크레딧 지급량·카드 요구·최소 생성 비용 충족 여부 미확인.",
+        "cycle": "미공개.",
+        "notes": "직접 열람 생성기 모델 선택 부분 Loading 표시. 공식 가격표는 유료 요금제와 구매 크레딧만 표시하므로 무료 생성 가능량은 확정하지 않음. 2026-12-08 운영사 공개 페이지 직접 열람 기준. 실제 가입·로그인·무료 잔액 지급·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "priority": 45,
+        "sources": [
+          "https://pixlr.com/video-generator/",
+          "https://pixlr.com/pricing/"
+        ],
+        "checked": "2026-12-08",
+        "current": true
+      }
+    }
+  ]
+}
