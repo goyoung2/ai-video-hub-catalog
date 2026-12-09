@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T00:58:53Z",
+  "entries": [
+    {
+      "key": "20261209-ai0-ad5-credits-h3max-grok-veo-free",
+      "kind": "new",
+      "summary": "AI-0(SevenSoft): 모바일 앱 광고 1회 5크레딧, 10분당 최대 10회. 웹과 잔액 공유, Grok Imagine 1.5 최저 60·Veo 3.1 100·H3 Max 150크레딧, 무료 플랜 표시. 워터마크 미확인.",
+      "observedAt": "2026-12-09",
+      "evidence": [
+        "https://ai-0.net/",
+        "https://ai-0.net/blog/how-ai0-credits-work",
+        "https://ai-0.net/playground/video/minimax-h3-max",
+        "https://ai-0.net/playground/video/grok-imagine-1-5",
+        "https://ai-0.net/playground/video/veo-3-1"
+      ],
+      "site": {
+        "name": "AI-0 — 광고 보상형 무료 멀티모델",
+        "url": "https://ai-0.net/",
+        "grade": "B",
+        "models": "무료 플랜 표시: Grok Imagine / 1.5 (60 CR~), Veo 3.1 (100~), MiniMax H3 MAX / Gemini Omni (150~), Muse Video / Wan 3.0 Prime (180~). T2V/I2V 모델별 옵션·해상도·길이 선택에 따라 단가 변동.",
+        "grant": "모바일 앱 선택 광고 1회당 5크레딧, 10분 창 최대 10회. 웹과 앱 동일 계정 잔액 공유. 최저 단가 기준 Grok 12회, Veo 20회, H3 Max 30회 광고 상당. 로그인 후 생성·다운로드 안내, 구매는 선택 사항. 워터마크·무료 크레딧 만료·카드 등록 요구는 미확인.",
+        "cycle": "10분당 광고 최대 10회; 광고 재고·계정 및 잔액에 따른 제한 가능. 하루 총량 보장 없음.",
+        "notes": "2K 등 모델 자체 최대 사양을 무료 최저 단가 사양으로 해석하지 않음. 8월 공식 가이드의 Grok 45크레딧 예시는 현재 모델 페이지의 최저 60크레딧 대신 쓰지 않음. 2026-12-09 운영사 공개 홈페이지·가격표 또는 모델별 문서 직접 열람 기준. 실제 앱 설치·가입·로그인·무료 잔액 수령·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "priority": 24,
+        "sources": [
+          "https://ai-0.net/",
+          "https://ai-0.net/blog/how-ai0-credits-work",
+          "https://ai-0.net/playground/video/minimax-h3-max",
+          "https://ai-0.net/playground/video/grok-imagine-1-5",
+          "https://ai-0.net/playground/video/veo-3-1"
+        ],
+        "checked": "2026-12-09",
+        "current": true
+      }
+    },
+    {
+      "key": "20261209-rendastic-daily10-credit-rollover-no-expiry",
+      "kind": "changed",
+      "summary": "Rendastic 무료 정책 보완: 로그인 회원 UTC 일일 첫 방문 10크레딧, 미사용분 이월 및 만료 없음. Rendastic 1.0 480p·4초 무워터마크 영상 10크레딧. 비회원 공유 일일 1회 유지.",
+      "observedAt": "2026-12-09",
+      "evidence": [
+        "https://rendastic.com/",
+        "https://rendastic.com/pricing"
+      ],
+      "site": {
+        "name": "Rendastic — 일일 무료 크레딧 이월 및 만료 없음",
+        "url": "https://rendastic.com/",
+        "grade": "B",
+        "models": "Rendastic 1.0 T2V/I2V, 480p·4초, 무료 음향 비보장. 무료 크레딧은 해당 영상에 사용; 유료 모델 카탈로그와 구분.",
+        "grant": "비회원 하루 공유 1회 유지. 로그인 회원 UTC 일일 첫 방문 자동 10 무료 크레딧, 적격 영상당 10크레딧, 미사용분 이월·만료 없음. 회원 이미지·오디오 공유 일일 무료 시도 별도 안내. 무료 슬롯 가용성 조건부. 무료 출력 자체 워터마크 없음(공식 안내).",
+        "cycle": "UTC 00:00 갱신(한국 오전 9시), 회원 무료 크레딧 누적 가능. 비회원 일일 시도와 별개이며 중복 이용량 합산하지 않음.",
+        "notes": "공식 가격표 FAQ에서 이틀 적립 20크레딧으로 적격 영상 2편 가능 명시. 이전 공개 피드 20261121-rendastic-free-model-rendastic10-480p4s-muse-correction의 비회원 일일 1회와 이월 불가 기록을 회원 무료 크레딧과 구분해 보완. 페이지 자체 갱신일이 과거이므로 12월 9일 신규 시행으로 단정하지 않음. 기본 카탈로그에 없는 기존 공개 피드 신규 서비스이므로 임의 seed_N ID를 부여하지 않음. 2026-12-09 운영사 공개 홈페이지·가격표 또는 모델별 문서 직접 열람 기준. 실제 앱 설치·가입·로그인·무료 잔액 수령·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "priority": 7,
+        "sources": [
+          "https://rendastic.com/",
+          "https://rendastic.com/pricing"
+        ],
+        "checked": "2026-12-09",
+        "current": true
+      }
+    }
+  ]
+}
