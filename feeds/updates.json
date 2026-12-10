@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T01:00:15.950Z",
+  "generatedAt": "2026-12-10T00:59:23.113Z",
   "entries": [
     {
       "key": "20261020-kavel-free",
@@ -5869,6 +5869,62 @@
         ],
         "checked": "2026-12-09",
         "current": true
+      }
+    },
+    {
+      "key": "20261210-refvid-129-welcome-h3-card-verification",
+      "kind": "changed",
+      "summary": "RefVid H3 전용 공식 FAQ에서 가입 129크레딧(11월 17일 기록 118) 및 무료 첫 영상에 일회성 $0 카드 인증 요구 확인. H3 768p·5초·오디오 110크레딧, 무워터마크. 지역별 Vidu Q2 대체 가능.",
+      "observedAt": "2026-12-10",
+      "evidence": [
+        "https://refvid.com/minimax-h3-free-online",
+        "https://refvid.com/pricing",
+        "https://refvid.com/best-free-ai-video-generators"
+      ],
+      "site": {
+        "name": "RefVid — 가입 129크레딧 및 $0 카드 인증",
+        "url": "https://refvid.com/minimax-h3-free-online",
+        "grade": "U",
+        "models": "MiniMax H3 768p·5초·오디오 포함 110 CR(22 CR/초). 2K 또는 더 긴 H3는 무료 잔액 초과. 일반 가격표의 첫 무료 경로는 Kling 3.0 Omni 720p·4초 또는 일부 지역 Vidu Q2 360p.",
+        "grant": "H3 전용 안내상 가입 129 CR 일회성, Google 또는 이메일 로그인 및 일회성 $0 카드 확인 필요(운영사 설명상 결제·구독·카드 저장 없음). 무료·유료 MP4 자체 워터마크 없음, 상업적 이용 허용. 한국 적용 및 실제 카드 인증 미시험.",
+        "cycle": "가입 일회성; 정기 자동 갱신 안내 없음.",
+        "notes": "이전 공개 제안 20261108-refvid-free180-kling3omni-1080p4s-watermarkfree 및 20261117-refvid-free180-vs-118-h3-model-budget-correction 보완. 현행 129 CR은 Kling 1080p·4초 164 CR 미만. 일반 가격표에는 무료 카드 인증 여부 명시가 없어 H3 전용 경로에 한정해 카드 필요를 기록. 일반 첫 무료 영상과 H3 무료 영상을 별개로 합산하지 않음. 기존 업데이트에만 있는 서비스이므로 임의 seed_N ID 없음. 2026-12-10 운영사 공개 웹페이지·가격표·FAQ 직접 열람. 실제 가입·로그인·무료 크레딧 수령·카드 인증·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 정책 시행일과 다를 수 있음.",
+        "sources": [
+          "https://refvid.com/minimax-h3-free-online",
+          "https://refvid.com/pricing",
+          "https://refvid.com/best-free-ai-video-generators"
+        ],
+        "checked": "2026-12-10",
+        "current": true,
+        "priority": 4
+      }
+    },
+    {
+      "key": "20261210-framecompose-five-daily-seven-weekly-assembled-clean",
+      "kind": "new",
+      "summary": "FrameCompose 무료 영상 조립·편집 경로 신규 발견: 외부에서 준비한 스토리·이미지로 하루 최대 5편, AI가 생성하는 첫 이미지 장면은 하루 1개(주 7개), 토킹 카툰 하루 3편 안내. 무워터마크·무카드. Seedance 등 실제 동영상 모션 생성은 유료.",
+      "observedAt": "2026-12-10",
+      "evidence": [
+        "https://www.framecompose.com/",
+        "https://www.framecompose.com/pricing",
+        "https://www.framecompose.com/product-video-maker"
+      ],
+      "site": {
+        "name": "FrameCompose — 무료 이미지 조립형 영상·토킹 카툰",
+        "url": "https://www.framecompose.com/",
+        "grade": "B",
+        "models": "AI 스토리·이미지 장면, 카메라 이동·효과·음성·자막·음악 조립형 영상 및 토킹 카툰. Seedance·Kling 등 full-motion T2V/I2V는 유료 크레딧(일반 AI 영상 클립 최저 80 CR).",
+        "grant": "자체 준비 스토리·이미지 가져오기 방식 하루 최대 5편 조립, AI 첫 장면 이미지 생성 하루 1개(주 7개), 토킹 카툰 하루 3편 공식 가격표 안내. 무료 브라우저 내보내기·편집, 무워터마크·카드 불필요. 무료 파일 최대 해상도와 각 할당량 중복 관계는 미확인.",
+        "cycle": "일일/주간: 무료 AI 장면 하루 1개 UTC 자정 초기화(한국 오전 9시), 미사용 일일분 이월 없음. 다른 일일 한도 초기화 시각은 미공개.",
+        "notes": "무료 영상 5편은 자체 AI가 5편의 전체 움직임을 합성한다는 의미가 아니라 사용자가 공급한 스토리·사진을 편집 렌더링하는 경로. 무료 animated scene 역시 정지 이미지에 효과와 카메라 이동을 적용하며 등장인물 자체 모션 생성은 별도 유료. 토킹 카툰 세부 길이·출력 사양 및 상업적 사용 조건 미확인. 2026-12-10 운영사 공개 웹페이지·가격표·FAQ 직접 열람. 실제 가입·로그인·무료 크레딧 수령·카드 인증·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 정책 시행일과 다를 수 있음.",
+        "sources": [
+          "https://www.framecompose.com/",
+          "https://www.framecompose.com/pricing",
+          "https://www.framecompose.com/product-video-maker"
+        ],
+        "checked": "2026-12-10",
+        "current": true,
+        "priority": 31
       }
     }
   ]
