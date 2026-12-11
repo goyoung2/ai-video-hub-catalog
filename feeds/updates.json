@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T00:59:23.113Z",
+  "generatedAt": "2026-12-11T00:59:35.060Z",
   "entries": [
     {
       "key": "20261020-kavel-free",
@@ -5925,6 +5925,60 @@
         "checked": "2026-12-10",
         "current": true,
         "priority": 31
+      }
+    },
+    {
+      "key": "20261211-yvd-daily10-minimaxh3-768p5s",
+      "kind": "new",
+      "summary": "YVD AI Studio: 적격 무료 회원 24시간마다 10크레딧, MiniMax H3 768p·5초 기본 영상 10크레딧(참조 동영상 미사용). 이메일 인증 필요, 지급분 24시간 만료·미수령분 이월 불가. 다운로드 안내, 워터마크 미확인.",
+      "observedAt": "2026-12-11",
+      "evidence": [
+        "https://yvd.io/",
+        "https://yvd.io/pricing",
+        "https://yvd.io/guides/free-access"
+      ],
+      "site": {
+        "name": "YVD AI Studio — H3 768p 일일 무료",
+        "url": "https://yvd.io/",
+        "grade": "B",
+        "models": "MiniMax H3 T2V/I2V 기본 768p·5초, 참조 동영상 없이 10 CR. 참조 영상·장시간·고해상도는 추가 비용. 무료 기본 오디오 출력은 미검증.",
+        "grant": "적격 무료 회원 로그인 후 10 CR 수령, 해당 기본 영상 1편 상당. 이메일 인증 필수. 공식 생성 폼에서 일일 보상으로 기본 견적 충당 가능 표시. 다운로드 안내, 제공사 링크 만료 가능. 워터마크·카드 등록 요구는 현재 공개 정책에서 명확하지 않음.",
+        "cycle": "수령 후 24시간마다 다음 수령 가능, 개별 지급분 24시간 후 만료, 미수령분 누적 없음. 이미지·영상·음악 공용 잔액.",
+        "notes": "과거 검색 색인의 Uyo AI Studio 명칭 및 가입 20 CR 안내는 현재 직접 열람한 YVD 가격표/가이드에 없어 최초 추가 지급량으로 확정하지 않음. 상업 이용은 모델 약관 및 입력 권리 조건에 따름. 2026-12-11 운영사 공개 홈페이지·가격표·전용 생성기/가이드 직접 열람. 실제 가입·로그인·무료 잔액 수령·인증·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "sources": [
+          "https://yvd.io/",
+          "https://yvd.io/pricing",
+          "https://yvd.io/guides/free-access"
+        ],
+        "checked": "2026-12-11",
+        "current": true,
+        "priority": 9
+      }
+    },
+    {
+      "key": "20261211-seaimagine-h3-480p5s-zero-credit-guest",
+      "kind": "new",
+      "summary": "Sea Imagine AI: 무료 H3 전용 폼 480p·5초·0크레딧, 무가입·무워터마크·반복 무제한 안내(인증 및 무료 대기열 조건). 별도 회원 무료 가격표 가입 60·출석 20크레딧, 모델 제한. 기존 Flaq API와 연관 경로로 중복 할당량 미확인.",
+      "observedAt": "2026-12-11",
+      "evidence": [
+        "https://seaimagine.com/ko/free-minimax-h3/",
+        "https://seaimagine.com/ko/pricing/"
+      ],
+      "site": {
+        "name": "Sea Imagine AI — H3 비회원 0크레딧 생성 경로",
+        "url": "https://seaimagine.com/ko/free-minimax-h3/",
+        "grade": "U",
+        "models": "전용 무료 폼 MiniMax H3 480p·5초 T2V 또는 첫·끝 이미지 두 장 기반 생성, 16:9/9:16/1:1. 오디오 미확인. 고급 API 768p·2K와 별개.",
+        "grant": "무료 폼 0 CR, 무가입·무워터마크·다운로드 옵션 안내, 제출 전 인증 필요. 별도 회원 무료 가격표 가입 60 CR·일일 체크인 20 CR, 표준 모델 제한·느린 처리·15일 기록·워터마크 제거 없음. 해당 회원 잔액으로 생성 가능한 영상 수 및 카드 요구 미확인.",
+        "cycle": "비회원 전용 도구 총 생성 횟수 제한 없음 홍보, 대기열 가용량 조건. 회원 출석은 일일, 갱신 시각 및 무료 잔액 만료 미확인.",
+        "notes": "기존 20261205-flaq-h3-free-tool-no-signup-conditional과 달리 Sea Imagine 도메인에서 별도 480p·5초·0 CR 폼 및 회원 가격표가 확인됨. 공식 페이지에서 Flaq AI API 및 Max Video AI를 연결하므로 백엔드·할당량 공유 가능성을 배제하지 않으며 독립 무료 제공량으로 합산하지 않음. 회원 플랜 워터마크 조건을 전용 무료 폼과 구분. 2026-12-11 운영사 공개 홈페이지·가격표·전용 생성기/가이드 직접 열람. 실제 가입·로그인·무료 잔액 수령·인증·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 출시 또는 정책 시행일과 다를 수 있음.",
+        "sources": [
+          "https://seaimagine.com/ko/free-minimax-h3/",
+          "https://seaimagine.com/ko/pricing/"
+        ],
+        "checked": "2026-12-11",
+        "current": true,
+        "priority": 20
       }
     }
   ]
