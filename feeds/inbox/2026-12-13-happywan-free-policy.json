@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-13T00:57:49Z",
+  "entries": [
+    {
+      "key": "20261213-happywan-com-daily-random-credits",
+      "kind": "new",
+      "summary": "HappyWan 공식 서비스: 일일 로그인 보상 5/6/8/10/15/18/20 CR 무작위, 당일 UTC+8 자정 만료. 1080p 및 브랜드 워터마크 제거 유료. 최소 영상 단가 미확인.",
+      "observedAt": "2026-12-13",
+      "evidence": [
+        "https://www.happywan.com/",
+        "https://www.happywan.com/subscription",
+        "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201181905215/20261201181905215.html"
+      ],
+      "site": {
+        "name": "HappyWan — 공식 일일 로그인 무료 크레딧",
+        "url": "https://www.happywan.com/",
+        "grade": "U",
+        "models": "HappyWan 텍스트·첫 프레임·참조 기반 생성 및 편집. 무료 1080p 미지원, 최소 길이·단가 미확인.",
+        "grant": "무료 회원 일일 5/6/8/10/15/18/20 CR 동일 확률 안내. 브랜드 워터마크 제거 및 1080p 유료. 카드 및 무료 다운로드 조건 미확인. 동시 작업 한도 1~2개 공식 표시 상충.",
+        "cycle": "일일 로그인; 당일 UTC+8 23:59:59 만료(한국 다음날 00:59:59), 이월 불가.",
+        "notes": "공식 구독 페이지 직접 열람에서 일일 보상 및 1080p·워터마크 제거 유료 확인. 보상 숫자·만료 시각은 동일 공식 URL 검색 색인 상세 FAQ에 표시되나 직접 열람 응답에는 미노출. 가격표 직접 접근 실패. 유료 720p 5초 환산 약 30 CR을 무료 단가로 확정하지 않음. 기존 wan.video 및 happyhorse.com과 별도 도메인, 계정·할당량 공유 미확인. 2026-12-13 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 크레딧 수령·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "sources": [
+          "https://www.happywan.com/",
+          "https://www.happywan.com/subscription",
+          "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201181905215/20261201181905215.html"
+        ],
+        "checked": "2026-12-13",
+        "current": true,
+        "priority": 8
+      }
+    },
+    {
+      "key": "20261213-happy-wan-tv-40signup-480p2s",
+      "kind": "new",
+      "summary": "happy-wan.tv 독립 플랫폼: 가입 40 CR·30일·무카드, HappyWan 480p 2초 30 CR로 첫 1편 상당. Prime 유료, 무료 워터마크 미확인.",
+      "observedAt": "2026-12-13",
+      "evidence": [
+        "https://happy-wan.tv/updates",
+        "https://happy-wan.tv/free",
+        "https://happy-wan.tv/pricing"
+      ],
+      "site": {
+        "name": "HappyWan TV (독립) — 가입 40 CR",
+        "url": "https://happy-wan.tv/",
+        "grade": "B",
+        "models": "HappyWan 480p/720p/1080p 초당 15/30/60 CR, 2~45초 및 네이티브 오디오 안내. Prime 유료.",
+        "grant": "가입 40 CR로 480p 2초 30 CR 1편 상당(참조 영상 없음). 카드 불필요. 무료 다운로드 및 워터마크 미확인; 무워터마크·상업 라이선스 유료 혜택 안내.",
+        "cycle": "가입 일회성, 30일 유효. 반복 지급 미확인.",
+        "notes": "12월 8일 운영사 변경 공지가 무료 잔액으로 표준 HappyWan 접근 가능하다고 명시. 12월 5일 무료 안내 및 현행 가격표의 480p 2초 30 CR 견적 대조. 알리바바와 무관한 독립 사이트임을 운영사가 명시. 실제 백엔드 모델 정체 및 다른 사이트와 할당량 공유 미확인. 2026-12-13 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 크레딧 수령·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "sources": [
+          "https://happy-wan.tv/updates",
+          "https://happy-wan.tv/free",
+          "https://happy-wan.tv/pricing"
+        ],
+        "checked": "2026-12-13",
+        "current": true,
+        "priority": 22
+      }
+    },
+    {
+      "key": "20261213-happywan-run-weekly20-480p4s",
+      "kind": "new",
+      "summary": "happywan.run: 가입 16 CR, 7일 출석 20 CR(조건부 첫 주 30 CR), 480p 4초 20 CR로 주 1편 상당. 출석 크레딧 30일 유효.",
+      "observedAt": "2026-12-13",
+      "evidence": [
+        "https://happywan.run/docs",
+        "https://happywan.run/pricing"
+      ],
+      "site": {
+        "name": "HappyWan.run (독립 경로) — 출석형 무료",
+        "url": "https://happywan.run/",
+        "grade": "B",
+        "models": "운영사 표시 HappyWan 480p/720p/1080p 초당 5/8/15 CR, 최소 4초, 오디오 동시 생성 안내. Prime 별도 단가.",
+        "grant": "가입 16 CR(최저 영상 20 CR에는 부족), 7일 출석 20 CR, 가입 후 24시간 이내 첫 출석 및 7일 완주 시 첫 주 30 CR. 480p 4초 20 CR, MP4 다운로드 안내. 무료 카드·워터마크 조건 미확인; 유료 가격표 무워터마크 명시.",
+        "cycle": "7일 출석, 출석 지급분 수령 후 30일 만료. 가입 지급분 만료와 일일 갱신 시각 미확인.",
+        "notes": "12월 3일 갱신 운영사 사용 가이드와 가격표 대조. 동일 네트워크 기존 가입 시 보상 제한. 공급자 공식 서비스와 별도 도메인, 모델 정체와 백엔드 공유 미확인. 2026-12-13 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 크레딧 수령·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "sources": [
+          "https://happywan.run/docs",
+          "https://happywan.run/pricing"
+        ],
+        "checked": "2026-12-13",
+        "current": true,
+        "priority": 22
+      }
+    },
+    {
+      "key": "20261213-aihappywan-three-modes-daily-720p5s",
+      "kind": "new",
+      "summary": "aihappywan.com: T2V/I2V/R2V 각 하루 1편 720p·5초·오디오·무워터마크 안내. 실제 HappyWan 신모델 미지원, HappyHorse 1.1/Wan 3.0 사용. 공용 일일 한도 조건.",
+      "observedAt": "2026-12-13",
+      "evidence": [
+        "https://aihappywan.com/",
+        "https://aihappywan.com/pricing"
+      ],
+      "site": {
+        "name": "AIHappyWan (독립) — HH1.1/Wan3.0 일일 무료",
+        "url": "https://aihappywan.com/",
+        "grade": "B",
+        "models": "HappyHorse 1.1 모든 모드, Wan 3.0 T2V 선택 가능. HappyWan 신모델 지원 준비 중. 무료 720p·5초·네이티브 오디오 안내.",
+        "grant": "T2V/I2V/R2V 각각 하루 1편(합계 최대 3편), T2V 무가입·무카드, I2V/R2V Google 로그인 필요. 무워터마크 및 다운로드 안내. 1080p 및 장시간 무료 범위 외; 크레딧 판매 준비 중.",
+        "cycle": "일일 각 모드 1회, 전체 공용 일일 한도 소진 시 조기 종료 가능. 갱신 시각 미공개. 실패한 무료 시도 하루 최대 5회 복구 안내.",
+        "notes": "알리바바 비제휴 독립 서비스임을 운영사가 명시. 이름과 달리 HappyWan 모델은 아직 탑재하지 않았다고 홈페이지와 가격표에 명시. 무료 T2V 모델별 별도 한도 및 다른 사이트와 백엔드 공유 미확인. 2026-12-13 운영사 공개 페이지 직접 열람. 실제 가입·로그인·무료 크레딧 수령·영상 생성·다운로드·워터마크 실물 검사 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "sources": [
+          "https://aihappywan.com/",
+          "https://aihappywan.com/pricing"
+        ],
+        "checked": "2026-12-13",
+        "current": true,
+        "priority": 12
+      }
+    }
+  ]
+}
