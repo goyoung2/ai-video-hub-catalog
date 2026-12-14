@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T00:57:50Z",
+  "entries": [
+    {
+      "key": "20261214-happystudio-wan3-daily2-720p10s",
+      "summary": "happystudio.app 독립 서비스: Wan 3.0 T2V 480p/720p·5/8/10초·오디오·무워터마크 하루 2편, 무가입·무카드 안내.",
+      "evidence": [
+        "https://happystudio.app/",
+        "https://happystudio.app/terms"
+      ],
+      "kind": "new",
+      "observedAt": "2026-12-14",
+      "site": {
+        "name": "Happy Studio (독립) — Wan 3.0 일일 무료",
+        "url": "https://happystudio.app/",
+        "grade": "B",
+        "models": "운영사 표시 Wan 3.0 T2V, 480p/720p, 5/8/10초, 16:9/9:16/1:1, 오디오 선택. I2V 및 1080p 미지원.",
+        "grant": "브라우저당 하루 2편, 무가입·무카드·무워터마크 및 MP4 다운로드 안내. 실패한 생성은 할당량에서 차감하지 않는다고 명시.",
+        "cycle": "매일 현지 시간 자정 초기화; 이월 미지원.",
+        "notes": "2026-12-10 갱신된 생성기 및 FAQ 기준. 독립 운영 사이트이며 알리바바 공식 서비스가 아님. HappyWan 신모델이 아닌 Wan 3.0 사용 안내. 모델 정체 및 타 사이트와 백엔드/한도 공유 여부 미검증. 2026-12-14 운영사 공개 홈페이지·정책 문서 직접 열람. 실제 가입·로그인·무료 할당량 수령·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "priority": 12,
+        "sources": [
+          "https://happystudio.app/",
+          "https://happystudio.app/terms"
+        ],
+        "checked": "2026-12-14",
+        "current": true
+      }
+    },
+    {
+      "key": "20261214-happywan-viedo-signup10-480p4s",
+      "summary": "happywan-viedo.com 독립 서비스: Google 가입 10 CR 일회성, 480p 4초 9 CR로 1편 상당. 무료 워터마크·가입분 만료 미확인.",
+      "evidence": [
+        "https://happywan-viedo.com/",
+        "https://happywan-viedo.com/pricing"
+      ],
+      "kind": "new",
+      "observedAt": "2026-12-14",
+      "site": {
+        "name": "HappyWan Viedo (독립) — 가입 10 CR",
+        "url": "https://happywan-viedo.com/",
+        "grade": "B",
+        "models": "운영사 표시 HappyWan T2V/I2V/R2V; 480p/720p/1080p 초당 2.2/4.4/8.8 CR, 참조 영상 초수 포함 후 올림. 무료 480p 4초 기준; 무료 오디오 조건 미확인.",
+        "grant": "Google 로그인 후 10 CR 일회성, 결제 없이 무료 체험 안내. 480p 4초(참조 영상 없음)는 9 CR로 1편 상당. 생성 기록에서 다운로드 안내. 무료 워터마크 미확인(유료 플랜에 브랜드 워터마크 제거 명시), 별도 카드 인증 조건 미확인.",
+        "cycle": "가입 일회성, 반복 지급 미확인. 구매 크레딧 무기한 안내를 가입 보상에 적용하지 않음.",
+        "notes": "가격표 하단 5초 체험 문구와 10 CR 잔액/초당 2.2 CR 단가 상충(5초는 11 CR); 가격표 및 홈페이지의 4초·9 CR 구체 예시 채택. 독립 사이트이며 APIXO를 통한 처리라고 공개 FAQ 명시. 모델 정체와 다른 사이트와의 한도 공유 미확인. 2026-12-14 운영사 공개 홈페이지·정책 문서 직접 열람. 실제 가입·로그인·무료 할당량 수령·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "priority": 22,
+        "sources": [
+          "https://happywan-viedo.com/",
+          "https://happywan-viedo.com/pricing"
+        ],
+        "checked": "2026-12-14",
+        "current": true
+      }
+    },
+    {
+      "key": "20261214-fal-happywan-launch-two-free",
+      "summary": "fal HappyWan 출시 행사: 12월 7일부터 출시 주간 무료 로그인 계정에 480p 2편 제공 공지. 12월 14일 현재 공식 안내 유지하나 정확한 무료 계정 종료 시각·잔여 자격 미확인.",
+      "evidence": [
+        "https://fal.ai/happy-wan",
+        "https://fal.ai/learn/devs/happywan",
+        "https://fal.ai/nano-banana-3"
+      ],
+      "kind": "new",
+      "observedAt": "2026-12-14",
+      "site": {
+        "name": "fal.ai — HappyWan 출시 한정 무료 2편",
+        "url": "https://fal.ai/happy-wan",
+        "grade": "U",
+        "models": "Alibaba HappyWan; 행사 무료 계정 480p, 모델 자체 최대 45초·네이티브 오디오 지원. 무료 영상 길이 및 Prime 포함 여부 미확인.",
+        "grant": "로그인한 무료 fal 계정에 출시 주간 480p 영상 2편 공지. fal Agent/Create에서 사용, API 무료 보장 아님. 무료 카드·워터마크·다운로드 조건 미확인. 유료 플랜 대상 720p 5~250편은 무료 계정 혜택에서 제외.",
+        "cycle": "12월 7일 시작 출시 주간 한정 일회성. 12월 14일 관찰 당시 안내 유지, 무료 계정 정확한 종료 시각 미공개 및 행사 종료 임박; 반복 갱신 없음.",
+        "notes": "기존 fal seed_9/77/78/79와 다른 모델 및 행사 경로로 신규 등록, seed ID 없음. 무료 계정 실제 배정은 미확인; 유료 구독자의 12월 14일 가입 마감 및 2027-01-31 사용 기한을 무료 계정에 적용하지 않음. 종료 여부는 공식 업데이트 재확인 필요. 2026-12-14 운영사 공개 홈페이지·정책 문서 직접 열람. 실제 가입·로그인·무료 할당량 수령·영상 생성·다운로드·워터마크 실물 검사는 미실시. 관찰일은 시행일과 다를 수 있음.",
+        "priority": 18,
+        "sources": [
+          "https://fal.ai/happy-wan",
+          "https://fal.ai/learn/devs/happywan",
+          "https://fal.ai/nano-banana-3"
+        ],
+        "checked": "2026-12-14",
+        "current": true
+      }
+    }
+  ]
+}
