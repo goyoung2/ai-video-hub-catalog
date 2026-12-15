@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T01:01:00Z",
+  "entries": [
+    {
+      "key": "20261215-happywanvideome-welcome20-daily5-draft480p",
+      "kind": "new",
+      "summary": "happywanvideo.me 가입 20 CR(30일 유효), 480p 5초 20 CR로 첫 영상 상당. 생성기에는 일일 출석 +5 CR도 표시되나 세부 만료·이월 조건 미확인.",
+      "evidence": [
+        "https://happywanvideo.me/",
+        "https://happywanvideo.me/pricing"
+      ],
+      "observedAt": "2026-12-15",
+      "site": {
+        "name": "HappyWanVideo.me (독립) — 가입 20 CR·출석 5 CR",
+        "url": "https://happywanvideo.me/",
+        "grade": "B",
+        "models": "운영사 표시 HappyWan Standard 2~45초, 480p/720p/1080p 초당 4/9/18 CR, 오디오 포함 안내.",
+        "grant": "적격 신규 Google 로그인 20 CR, 480p 5초 20 CR. 720p 2초 18 CR은 공개 단가상 가능하나 실제 무료 접근 미확인. 생성기 일일 출석 +5 CR 표기. 무료 워터마크·카드 조건 미확인, MP4 출력 안내.",
+        "cycle": "가입 보상 30일 유효. 일일 출석 보상의 갱신 시각·만료·이월 미확인.",
+        "notes": "가격표의 가입 보상과 생성기 표시를 구분. 출석분은 가격표에 상세 조건이 없어 반복 생성 편수 확정 불가. 2026-12-15 운영사 공개 페이지 직접 열람. 실제 가입·로그인·크레딧 수령·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일과 다를 수 있음. 독립 운영 경로로 모델 실체 및 다른 사이트와의 백엔드·할당량 공유 여부 미검증.",
+        "priority": 22,
+        "sources": [
+          "https://happywanvideo.me/",
+          "https://happywanvideo.me/pricing"
+        ],
+        "checked": "2026-12-15",
+        "current": true
+      }
+    },
+    {
+      "key": "20261215-happywan-ai-com-free-engine-daily-conditional",
+      "kind": "new",
+      "summary": "happywan-ai.com: 가격표·약관상 무가입·무결제 오픈소스 무료 엔진 약 480p·3초·무음 MP4. 홈페이지의 일일 5초 및 로그인 20 CR 주장과 상세 정책 상충.",
+      "evidence": [
+        "https://happywan-ai.com/",
+        "https://happywan-ai.com/pricing",
+        "https://happywan-ai.com/terms"
+      ],
+      "observedAt": "2026-12-15",
+      "site": {
+        "name": "HappyWan-ai.com (독립) — 오픈소스 무료 엔진",
+        "url": "https://happywan-ai.com/",
+        "grade": "U",
+        "models": "무료 엔진: Hugging Face 등 제3자 호스팅 오픈소스 영상 모델(구체 모델 미확인), 약 480p·3초·무음. HappyWan 본체와 구분.",
+        "grant": "무가입·무카드·무료 MP4 다운로드 안내. 홈페이지 하루 1회 5초 및 로그인 일일 20 CR 주장이나 가격표는 약 3초 무음, 약관은 네트워크별 가변 일일 한도. HappyWan 자체의 무료 생성 및 워터마크 미확인.",
+        "cycle": "일일 제한 가능, 정확한 횟수·갱신 시각 미확인. 로그인 일일 20 CR은 상세 약관 확인 전 확정하지 않음.",
+        "notes": "무료 엔진은 공유 GPU 가용량·대기열 제한. 입력은 제3자 Hugging Face 앱으로 전송된다는 약관 안내. 모델·길이·오디오·가입 보상 상충은 보수적으로 기록. 2026-12-15 운영사 공개 페이지 직접 열람. 실제 가입·로그인·크레딧 수령·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일과 다를 수 있음. 독립 운영 경로로 모델 실체 및 다른 사이트와의 백엔드·할당량 공유 여부 미검증.",
+        "priority": 25,
+        "sources": [
+          "https://happywan-ai.com/",
+          "https://happywan-ai.com/pricing",
+          "https://happywan-ai.com/terms"
+        ],
+        "checked": "2026-12-15",
+        "current": true
+      }
+    },
+    {
+      "key": "20261215-happywana-first480p5s-preview-paywall",
+      "kind": "new",
+      "summary": "happywana.com: 적격 신규 계정 480p·5초 T2V/I2V 최초 1회 미리보기 무료, 다운로드는 크레딧 구매 또는 구독 필요.",
+      "evidence": [
+        "https://happywana.com/",
+        "https://happywana.com/pricing"
+      ],
+      "observedAt": "2026-12-15",
+      "site": {
+        "name": "Happywana.com (독립) — 첫 영상 미리보기 한정",
+        "url": "https://happywana.com/",
+        "grade": "U",
+        "models": "운영사 표시 HappyWan 480p·5초 T2V/I2V 무료 미리보기; 실제 모델·오디오 미검증.",
+        "grant": "적격 신규 회원 1편 생성·미리보기 무료. MP4 다운로드는 유료 구매 필요. 무료 워터마크·결제카드 조건 미확인.",
+        "cycle": "최초 1회; 정기 무료 지급 미확인.",
+        "notes": "홈페이지 FAQ가 다운로드 유료 잠금을 명시. 무료 다운로드 가능한 서비스와 별도 분류. 2026-12-15 운영사 공개 페이지 직접 열람. 실제 가입·로그인·크레딧 수령·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일과 다를 수 있음. 독립 운영 경로로 모델 실체 및 다른 사이트와의 백엔드·할당량 공유 여부 미검증.",
+        "priority": 35,
+        "sources": [
+          "https://happywana.com/",
+          "https://happywana.com/pricing"
+        ],
+        "checked": "2026-12-15",
+        "current": true
+      }
+    },
+    {
+      "key": "20261215-happywan-ai-ai-welcome60-preview-conditional",
+      "kind": "new",
+      "summary": "happywan-ai.ai 가격표 가입 60 CR 안내. 무료는 개인 비상업적 미리보기 용도; 무워터마크 MP4는 유료 혜택. 무료 생성 단가·원본 다운로드 범위 미확인.",
+      "evidence": [
+        "https://happywan-ai.ai/",
+        "https://happywan-ai.ai/pricing"
+      ],
+      "observedAt": "2026-12-15",
+      "site": {
+        "name": "HappyWan-ai.ai (독립) — 가입 60 CR 조건부",
+        "url": "https://happywan-ai.ai/",
+        "grade": "U",
+        "models": "운영사 표시 HappyWan·HappyWan Prime; 무료 접근 가능 모델·해상도·길이·단가 미확인.",
+        "grant": "가입 60 CR 안내. 무료 생성물은 개인 비상업적 미리보기 용도. 유료 구독·크레딧팩에 무워터마크 MP4 및 상업권 명시, 무료 다운로드/워터마크·카드 조건 미확인.",
+        "cycle": "가입 1회; 반복 지급 및 무료 크레딧 만료 미확인.",
+        "notes": "가입 보상으로 실제 생성 가능한 편수 미확인. 무료 1080p 혹은 무워터마크 경로로 분류하지 않음. 2026-12-15 운영사 공개 페이지 직접 열람. 실제 가입·로그인·크레딧 수령·영상 생성·MP4 다운로드·워터마크 실물 검사 미실시. 관찰일은 정책 시행일과 다를 수 있음. 독립 운영 경로로 모델 실체 및 다른 사이트와의 백엔드·할당량 공유 여부 미검증.",
+        "priority": 35,
+        "sources": [
+          "https://happywan-ai.ai/",
+          "https://happywan-ai.ai/pricing"
+        ],
+        "checked": "2026-12-15",
+        "current": true
+      }
+    }
+  ]
+}
